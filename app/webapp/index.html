@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>webapp</title>
+  </head>
+  <body>
+    <form method="post" enctype="multipart/form-data" action="http://localhost:8080/upload" onsubmit="(event) => event.preventDefault()">
+      <input type="hidden" name="source" value="file" />
+      <input type="name" name="name" value="Test name" autocomplete="off" />
+      <input type="file" name="file" />
+      <button type="submit">Send</button>
+    </form>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

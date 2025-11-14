@@ -1,0 +1,16 @@
+{
+  "private": true,
+  "devDependencies": {
+    "@total-typescript/tsconfig": "1.0.4"
+  },
+  "pnpm": {
+    "overrides": {
+      "vite": "npm:rolldown-vite@latest"
+    },
+    "onlyBuiltDependencies": [
+      "@parcel/watcher",
+      "esbuild",
+      "msgpackr-extract"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+.direnv/
+dist/
+node_modules/
+var/
+
+.env
+docker-compose.override.yaml

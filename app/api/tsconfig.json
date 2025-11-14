@@ -1,0 +1,17 @@
+{
+  "extends": ["@total-typescript/tsconfig/tsc/no-dom/app"],
+  "compilerOptions": {
+    "composite": true,
+    "sourceMap": true,
+    "plugins": [
+      {
+        "name": "@effect/language-service",
+        "transform": "@effect/language-service/transform",
+      }
+    ],
+    "verbatimModuleSyntax": false
+  },
+  "include": [
+    "source/**/*.ts"
+  ],
+}
